@@ -1,0 +1,28 @@
+/* Hide scrollbar globally */
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Custom scrollbar for login and signup containers */
+.login-mobile-container::-webkit-scrollbar,
+.signup-mobile-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.login-mobile-container::-webkit-scrollbar-track,
+.signup-mobile-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.login-mobile-container::-webkit-scrollbar-thumb,
+.signup-mobile-container::-webkit-scrollbar-thumb {
+  background: rgba(0, 121, 107, 0.3);
+  border-radius: 10px;
+}
+
+.login-mobile-container::-webkit-scrollbar-thumb:hover,
+.signup-mobile-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 121, 107, 0.5);
+}

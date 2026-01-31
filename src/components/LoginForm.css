@@ -1,0 +1,194 @@
+/* Color Palette */
+:root {
+  --primary-teal: #00796b;
+  --dark-teal: #004d40;
+  --background-color: #b2dfdb;;
+  --input-bg: #f5f5f5;
+  --white: #ffffff;
+}
+
+/* Input field icons styling */
+.field-icon-img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  opacity: 0.6; /* Thoda muted effect ke liye */
+}
+
+/* Social buttons image styling */
+.social-btn img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* Ensure the button stays circular as per image_e97ef8.png */
+.social-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #eee;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-btn:hover {
+  background-color: #f9f9f9;
+  transform: translateY(-2px);
+}
+
+.login-wrapper {
+    width: 200vh;
+  height: 200vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #b2dfdb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-mobile-container {
+  width: 375px;
+  height: 700px;
+  background-color: var(--primary-teal);
+  border-radius: 40px;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 20px 50px rgba(0, 77, 64, 0.3);
+}
+
+.login-brand-section {
+  padding: 50px 30px;
+  color: var(--white);
+}
+
+.login-brand-section h1 {
+  font-size: 42px;
+  margin: 0;
+  font-weight: 800;
+}
+
+.login-brand-section p {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+/* Rounded bottom card logic from image_e97ef8.png */
+.login-form-card {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 70%;
+  background-color: var(--white);
+  border-top-left-radius: 50px;
+  padding: 40px 30px;
+  box-sizing: border-box;
+}
+
+.login-form-card h2 {
+  color: var(--primary-teal);
+  margin-bottom: 30px;
+}
+
+.input-field {
+  background-color: var(--input-bg);
+  border-radius: 15px;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.input-field input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  margin-left: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 25px;
+}
+
+.forgot-password a {
+  color: #888;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.login-btn {
+  width: 100%;
+  background-color: var(--primary-teal);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 30px; /* Pill shape from design */
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: var(--dark-teal);
+}
+
+.social-divider {
+  text-align: center;
+  margin: 25px 0;
+  position: relative;
+}
+
+.social-divider span {
+  background: white;
+  padding: 0 10px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.social-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #eee;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.signup-link {
+  text-align: center;
+  font-size: 12px;
+  color: #666;
+}
+
+.signup-link a {
+  color: var(--primary-teal);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-size: 12px;
+  margin-bottom: 15px;
+  text-align: center;
+}
